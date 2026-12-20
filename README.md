@@ -204,3 +204,12 @@ Approximate costs per generation:
 - **Total per campaign**: ~$$1.70 – $3.42
 
 ---
+
+### Optional X search
+
+TwitterAPI.io has shut down. To enable the agent's `advanced_search` and
+`get_user_posts` tools, set `X_SEARCH_PROVIDER=blipbird` and a separate
+`BLIPBIRD_API_KEY` in the agent environment. Restart with an empty cursor.
+Each call reads one page and live results can incur charges. Remove both
+settings to restore the legacy configuration. The disabled trends tool
+and the other agents' credentials are unchanged.
